@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GPT-6.3 Astra | 下一代 AI 智能模型</title>
+<style>
+:root{--bg:#080b17;--panel:#11172a;--text:#f4f5ff;--muted:#9ba6c2;--purple:#a78bfa;--blue:#60a5fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;line-height:1.7}
+nav{position:sticky;top:0;z-index:10;background:#080b17eF;backdrop-filter:blur(16px);border-bottom:1px solid #252b40;padding:15px 6%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:19px;letter-spacing:1px}
+.logo span{color:var(--purple)}
+nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:13px}
+nav a:hover{color:white}
+.hero{padding:105px 7% 85px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#5036a455,transparent 60%)}
+.tag{display:inline-block;padding:5px 14px;border:1px solid #8b5cf6;border-radius:30px;color:#c4b5fd;font-size:12px}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.12;margin:25px 0 18px;letter-spacing:-2px}
+.gradient{background:linear-gradient(100deg,#c4b5fd,#60a5fa);color:transparent;background-clip:text}
+.hero p{max-width:650px;margin:0 auto;color:var(--muted);font-size:17px}
+.actions{margin-top:32px}
+.btn{display:inline-block;padding:12px 24px;border-radius:9px;background:#8b5cf6;color:white;text-decoration:none;font-weight:600;margin:5px}
+.btn.secondary{background:#202941;border:1px solid #39415b}
+section{padding:75px 7%;max-width:1250px;margin:auto}
+.heading{font-size:32px;margin:0 0 10px}
+.sub{color:var(--muted);margin-bottom:35px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:17px}
+.card{background:linear-gradient(145deg,#151d34,#101526);border:1px solid #28334d;border-radius:15px;padding:24px}
+.card .icon{font-size:27px}
+.card h3{margin:12px 0 8px}
+.card p,.card li{font-size:14px;color:var(--muted)}
+.card ul{padding-left:20px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
+.metric{background:#121a30;border:1px solid #293651;border-radius:13px;padding:24px}
+.metric strong{display:block;font-size:32px;color:#b9a2ff}
+.metric span{font-size:13px;color:var(--muted)}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;margin:35px 0}
+.feature .visual{border-radius:16px;min-height:210px;background:radial-gradient(circle at 30% 30%,#7254c5,#1b2c52 65%,#101526);display:grid;place-items:center;font-size:65px}
+.feature p{color:var(--muted)}
+.steps{counter-reset:step}
+.step{display:flex;gap:18px;margin:20px 0;align-items:flex-start}
+.step b{background:#302454;color:#c4b5fd;border-radius:10px;padding:8px 13px}
+table{width:100%;border-collapse:collapse;background:#11172a;border-radius:12px;overflow:hidden}
+td,th{padding:15px;text-align:left;border-bottom:1px solid #28334d;font-size:14px}
+th{color:#c4b5fd}
+td{color:var(--muted)}
+.callout{padding:28px;border:1px solid #6951ae;background:linear-gradient(120deg,#291d4b,#131c34);border-radius:15px}
+footer{text-align:center;padding:45px 20px;border-top:1px solid #28334d;color:var(--muted);font-size:13px}
+a{color:#b9a2ff}
+@media(max-width:650px){
+nav{padding:12px 5%}nav div:last-child{display:none}
+section{padding:55px 6%}.feature{grid-template-columns:1fr}
+.hero{padding:75px 6%}
+}
+</style>
+</head>
+<body>
+<nav>
+ <div class="logo">OPENAI <span>× ASTRA</span></div>
+ <div><a href="#features">核心能力</a><a href="#data">性能数据</a><a href="#work">应用场景</a><a href="#access">如何使用</a></div>
+</nav>
+
+<header class="hero">
+ <span class="tag">OPENAI · 2026.12.11</span>
+ <h1>GPT-6.3<br><span class="gradient">ASTRA</span></h1>
+ <p>不只是回答问题，而是研究、分析、设计、执行和持续优化。探索下一代 AI 专业智能模型。</p>
+ <div class="actions">
+  <a class="btn" href="#features">探索核心能力 ↓</a>
+  <a class="btn secondary" href="https://openai.com/index/introducing-gpt-6-3-astra/">官方发布介绍 ↗</a>
+ </div>
+</header>
+
+<section id="features">
+ <h2 class="heading">01 / 六大核心能力</h2>
+ <p class="sub">从日常问答走向复杂专业任务。</p>
+ <div class="grid">
+  <article class="card"><div class="icon">🧠</div><h3>持久推理</h3><p>通过 Persistent Mode 持续推进任务，检查进度、验证假设、尝试不同方案。API 支持最长 24 小时的任务期限。</p></article>
+  <article class="card"><div class="icon">🎬</div><h3>音视频理解</h3><p>理解录音中的语气、背景声音和多人对话，也能结合视频画面理解动作与声音之间的关系。</p></article>
+  <article class="card"><div class="icon">📊</div><h3>专业分析</h3><p>分析复杂文档、财务模型、商业数据和研究资料，寻找隐藏关联并形成有依据的结论。</p></article>
+  <article class="card"><div class="icon">🎨</div><h3>视觉设计</h3><p>协助网站设计、界面构建、动画制作和视觉方案迭代，改善布局与细节表现。</p></article>
+  <article class="card"><div class="icon">💻</div><h3>软件工程</h3><p>理解项目规范、编写代码、运行测试，并在检查失败后尝试其他解决方法。</p></article>
+  <article class="card"><div class="icon">📚</div><h3>长文档处理</h3><p>具备百万级 Token 上下文规格，适合处理大型资料集合和长周期项目。</p></article>
+ </div>
+</section>
+
+<section id="data">
+ <h2 class="heading">02 / 核心性能指标</h2>
+ <p class="sub">官方公布的模型规格及基准测试结果。</p>
+ <div class="metrics">
+  <div class="metric"><strong>105万</strong><span>Token 上下文窗口</span></div>
+  <div class="metric"><strong>12.8万</strong><span>最大输出 Token</span></div>
+  <div class="metric"><strong>71.7%</strong><span>Vals Index 专业工作</span></div>
+  <div class="metric"><strong>67.3%</strong><span>Terminal-Bench 4.1</span></div>
+  <div class="metric"><strong>78.9%</strong><span>Terminal-Bench Science</span></div>
+  <div class="metric"><strong>51.0%</strong><span>内部商业数据分析测试</span></div>
+ </div>
+ <p class="sub" style="margin-top:18px">注：上下文和输出规格为 API 规格，基准成绩取决于具体测试条件，不等于日常任务成功率。</p>
+</section>
+
+<section>
+ <h2 class="heading">03 / Persistent Mode 的工作方式</h2>
+ <p class="sub">从一次性回答，走向持续执行与自我检查。</p>
+ <div class="feature">
+  <div><h3>给定目标，持续推进</h3><p>模型可以在多轮工具调用中围绕同一个目标工作，检查结果、发现问题并调整方案。</p></div>
+  <div class="visual">♾️</div>
+ </div>
+ <div class="grid">
+  <div class="card"><h3>① 理解目标</h3><p>明确任务要求、约束条件和交付标准。</p></div>
+  <div class="card"><h3>② 制定计划</h3><p>拆解任务，安排执行步骤和验证方式。</p></div>
+  <div class="card"><h3>③ 执行与检查</h3><p>调用工具，分析结果，发现错误。</p></div>
+  <div class="card"><h3>④ 迭代交付</h3><p>调整方案，完善最终成果。</p></div>
+ </div>
+</section>
+
+<section id="work">
+ <h2 class="heading">04 / 产品经理的五个应用场景</h2>
+ <p class="sub">让 AI 承担更多研究和执行工作，把精力留给产品判断。</p>
+ <div class="grid">
+  <div class="card"><div class="icon">🔍</div><h3>竞品研究</h3><p>搜集竞品资料、分析功能矩阵、研究商业模式，输出竞品分析报告。</p></div>
+  <div class="card"><div class="icon">📋</div><h3>PRD 设计</h3><p>从产品想法开始，梳理用户角色、业务流程、功能结构和异常逻辑。</p></div>
+  <div class="card"><div class="icon">🎙️</div><h3>用户研究</h3><p>分析访谈录音，识别用户痛点、行为模式和产品改进机会。</p></div>
+  <div class="card"><div class="icon">📈</div><h3>数据分析</h3><p>分析 Excel、转化漏斗、留存数据和业务表现，寻找优化方向。</p></div>
+  <div class="card"><div class="icon">🖥️</div><h3>产品原型</h3><p>从产品架构到界面设计，进一步构建可演示的交互原型。</p></div>
+  <div class="card"><div class="icon">📝</div><h3>立项报告</h3><p>整合行业研究、用户需求、竞品分析和产品规划，形成完整方案。</p></div>
+ </div>
+ <div class="callout" style="margin-top:28px">
+  <h3>一个实际任务示例</h3>
+  <p>「研究 AI 客服市场，分析 5 个主要竞品，梳理目标用户和核心需求，制定产品定位与功能架构，最后输出完整立项报告。」</p>
+ </div>
+</section>
+
+<section>
+ <h2 class="heading">05 / ChatGPT、Work 与 Codex</h2>
+ <p class="sub">不同工具入口，承担不同工作。</p>
+ <table>
+  <tr><th>产品</th><th>核心定位</th><th>主要用途</th></tr>
+  <tr><td>ChatGPT</td><td>智能对话</td><td>分析、写作、研究、问答</td></tr>
+  <tr><td>ChatGPT Work</td><td>工作执行</td><td>跨文件、网页和应用完成任务</td></tr>
+  <tr><td>Codex</td><td>软件工程</td><td>编程、测试、开发与项目维护</td></tr>
+ </table>
+</section>
+
+<section id="access">
+ <h2 class="heading">06 / 如何使用 GPT-6.3 Astra</h2>
+ <div class="card">
+  <h3>ChatGPT</h3>
+  <p>官方公布的开放范围包括 Plus、Pro、Business、Edu 和 Enterprise，按阶段逐步开放。</p>
+  <h3>Codex</h3>
+  <p>可以通过模型选择器选择 GPT-6.3 Astra。Persistent Mode 可通过界面中的 ∞ 入口启用。</p>
+  <h3>API</h3>
+  <p>模型 ID：<code>gpt-6.3-astra</code></p>
+  <p>输入价格：$8 / 百万 Token；输出价格：$40 / 百万 Token。缓存输入另计。</p>
+  <a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra">查看官方 API 文档 ↗</a>
+ </div>
+</section>
+
+<section>
+ <div class="callout">
+  <h2>AI 的价值，不只是生成答案</h2>
+  <p>真正值得期待的是：把目标交给 AI，让它承担研究、分析、执行和检查工作，而人负责方向、判断和最终决策。</p>
+  <p><strong>GPT-6.3 Astra × ChatGPT Work</strong><br>让 AI 从助手逐渐成为工作伙伴。</p>
+ </div>
+</section>
+
+<footer>
+ <p>GPT-6.3 ASTRA · MODEL INTRODUCTION</p>
+ <p>资料来源：OpenAI 官方发布页、模型文档及 API 文档</p>
+ <p><a href="https://openai.com/index/introducing-gpt-6-3-astra/">产品介绍</a>　·　
+ <a href="https://learn.chatgpt.com/docs/whats-new/gpt-63-astra">使用指南</a>　·　
+ <a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra">API 文档</a></p>
+</footer>
+</body>
+</html>
